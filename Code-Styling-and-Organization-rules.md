@@ -1,6 +1,7 @@
 # Clean Code rules:
 
 Ref: [Clean Code](https://www.oreilly.com/library/view/clean-code-a/9780136083238/) and [Summary](https://gist.githubusercontent.com/wojteklu/73c6914cc446146b8b533c0988cf8d29/raw/c7a44d774fc3b09a0d5f0f58888550ba0ac694b9/clean_code.md)
+
 Code is clean if it can be understood easily – by everyone on the team. Clean code can be read and enhanced by a developer other than its original author. With understandability comes readability, changeability, extensibility and maintainability.
 ___________________________
 
@@ -104,8 +105,8 @@ ___________________________
 # Clean architecture rules:
 ![telegram-cloud-photo-size-2-5318942252065741374-x](https://github.com/GregGrim/fastapi-tut/assets/36775237/9f80fd0d-082a-4805-a808-c3803daf2fb1)
 
-
-!!! Read [ARTICLE](https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html) !!!
+> [!IMPORTANT] 
+> Read full [ARTICLE](https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html)
 
 ## Here will be a quick example of a structure of our code.
 
