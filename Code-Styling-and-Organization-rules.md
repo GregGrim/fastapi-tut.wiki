@@ -103,10 +103,11 @@ ___________________________
 6. Opacity. The code is hard to understand.
 
 # Clean architecture rules:
-![telegram-cloud-photo-size-2-5318942252065741374-x](https://github.com/GregGrim/fastapi-tut/assets/36775237/9f80fd0d-082a-4805-a808-c3803daf2fb1)
 
 > [!IMPORTANT] 
 > Read full [ARTICLE](https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html)
+
+![clean architecture onion](https://github.com/GregGrim/fastapi-tut/assets/36775237/9f80fd0d-082a-4805-a808-c3803daf2fb1)
 
 ## Here will be a quick example of a structure of our code.
 
